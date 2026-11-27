@@ -1,13 +1,4 @@
-oll) {
-                showNotification('Please enter a roll number.', 'warning');
-                return;
-            }
-            
-            // Check if student already exists in preview
-            if (generatedStudentsPreview.some(s => s.rollNumber === individualRoll)) {
-                showNotification('Student already in the list.', 'warning');
-                return;
-            }
+
             
             // Extract number from roll number for name
             const match = individualRoll.match(/(\d+)$/);
